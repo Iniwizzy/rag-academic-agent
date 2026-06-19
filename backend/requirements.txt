@@ -1,0 +1,27 @@
+fastapi==0.115.0
+uvicorn[standard]==0.30.6
+python-multipart==0.0.9
+python-dotenv==1.0.1
+pydantic==2.9.2
+
+# LangChain stack (0.3.x family - matches existing local install)
+langchain==0.3.30
+langchain-community==0.3.31
+langchain-core==0.3.86
+langchain-openai==0.2.14
+langchain-huggingface==0.1.2
+langchain-text-splitters==0.3.11
+langchain-chroma==0.1.4
+
+# Vector DB
+chromadb==0.5.23
+
+# Embeddings (HuggingFace)
+sentence-transformers==3.2.1
+
+# Document loaders
+pypdf==5.0.1
+docx2txt==0.8
+
+# Web search tools
+ddgs==9.14.4

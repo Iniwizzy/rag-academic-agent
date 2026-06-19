@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.env
+
+# Data
+data/
+!data/.gitkeep
+
+# Editor
+.vscode/
+.idea/
